@@ -1,0 +1,31 @@
+1
+00:00:03,208 --> 00:00:06,980
+On 2 January the service desk opens to hundreds of stale,
+
+2
+00:00:06,980 --> 00:00:11,148
+duplicate, and urgent tickets with no honest plan for the week.
+
+3
+00:00:12,142 --> 00:00:16,536
+The Capacity Plate runs an exact 0/1 knapsack in tenths of
+
+4
+00:00:16,536 --> 00:00:20,552
+an hour to pack the highest-value work into the week.
+
+5
+00:00:21,359 --> 00:00:25,570
+In Compost, safe-close proposals cap at 25 items and
+
+6
+00:00:25,570 --> 00:00:29,539
+require a second reviewer who is not the decider.
+
+7
+00:00:30,346 --> 00:00:34,206
+In Pantry Sort, deferring an item without a review date within
+
+8
+00:00:34,206 --> 00:00:37,816
+30 days is refused so nothing disappears into the freezer.
